@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7vh 6vw;
+  height: 10vh;
+}
+/* .navbar .logo {
+  font-size: 3.5vw;
+  font-weight: bold;
+  color: #333;
+} */
+
+.logo img {
+  height: 20vh;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar .menu {
+  display: flex;
+  gap: 3vw;
+  list-style: none;
+  color: #333;
+
+}
+.menu li {
+    cursor: pointer;
+}
+
+.navbar .username {
+  background-color: #e7f6ff;
+  color: #2faeff;
+  padding: 1vh 1.5vw;
+  border-radius: 12px;
+  font-weight: 600;
+} 
+
+
+
+.outer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 6vw;
+  height: 80vh; 
+}
+
+.left {
+    width: 30vw;
+  
+}
+
+.left h1 {
+   font-size: 3vw;
+   margin-bottom: 2vh;
+    margin-bottom: 10px;
+     line-height: 1.2;
+    color: #333;
+} 
+
+.left span{
+    color: #06a8ff; 
+}
+.left p {
+    font-size: 1.11vw;
+    margin-bottom: 3vh;
+    color: #555;
+     line-height: 1.6;
+}
+
+    .left button {
+    background-color: #34b5ff;
+    color: #fff;
+    padding: 3vh 2.7vw;
+    border-radius: 12px;
+    border: none;
+    font-size: 1vw;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+} 
+
+
+
+
+
+
+
+.right {
+  width: 40vw;
+  height: 60vh;
+  background: url(https://tse3.mm.bing.net/th/id/OIP.2h3D0F3MS80wuHe4TSqorQHaEO?pid=Api&P=0&h=180)
+    no-repeat center center / contain;
+}
